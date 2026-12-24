@@ -8,7 +8,7 @@ This is a PyTorch implementation of the paper [Segment Anything In-Context via V
 @inproceedings{wang2027segment,
   title={Segment Anything In-Context via Visual Demonstrations},
   author={Yuzhu Wang and Manni Duan and Hongliang Ye and Shu Kong},
-  booktitle={International Conference on Learning Representations},
+  booktitle={The Fifteenth International Conference on Learning Representations},
   year={2027}
 }
 ```
