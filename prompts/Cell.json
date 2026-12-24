@@ -1,0 +1,32 @@
+{
+    "1": [
+        "A172_Phase_A7_1_00d08h00m_4.jpg",
+        "BT474_Phase_A3_1_00d16h00m_1.jpg",
+        "BV2_Phase_B4_2_00d08h00m_2.jpg",
+        "Huh7_Phase_A10_2_02d16h00m_4.jpg",
+        "MCF7_Phase_F4_1_00d00h00m_1.jpg",
+        "SHSY5Y_Phase_C10_1_01d16h00m_3.jpg",
+        "SKOV3_Phase_G4_1_01d08h00m_4.jpg",
+        "SkBr3_Phase_F3_2_00d20h00m_2.jpg"
+    ],
+    "2": [
+        "A172_Phase_A7_1_02d20h00m_1.jpg",
+        "BT474_Phase_C3_2_05d00h00m_1.jpg",
+        "BV2_Phase_C4_2_02d16h00m_2.jpg",
+        "Huh7_Phase_A10_1_03d12h00m_1.jpg",
+        "MCF7_Phase_G4_1_03d12h00m_3.jpg",
+        "SHSY5Y_Phase_D10_2_03d00h00m_3.jpg",
+        "SKOV3_Phase_H4_2_03d00h00m_1.jpg",
+        "SkBr3_Phase_E3_2_02d12h00m_2.jpg"
+    ],
+    "3": [
+        "A172_Phase_B7_1_02d12h00m_4.jpg",
+        "BT474_Phase_B3_2_04d12h00m_1.jpg",
+        "BV2_Phase_D4_1_02d20h00m_2.jpg",
+        "Huh7_Phase_A10_2_04d00h00m_3.jpg",
+        "MCF7_Phase_E4_2_03d00h00m_1.jpg",
+        "SHSY5Y_Phase_D10_1_03d04h00m_2.jpg",
+        "SKOV3_Phase_H4_2_02d16h00m_2.jpg",
+        "SkBr3_Phase_H3_1_03d04h00m_1.jpg"
+    ]
+}
