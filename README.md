@@ -33,7 +33,7 @@ All training and evaluation datasets used in SAYD are publicly available. Please
 
 The SAYD model architecture is implemented in `models/ICL.py`. It supports various image encoders, which are respectively implemented in `vit.py`, `vit_pe.py`, and `vit_dinov3.py`. Additionally, the Hungarian matching and loss functions are implemented in `matcher.py` and `criterion.py`.
 
-**Pre-trained SAYD** can be downloaded [here](https://drive.google.com/file/d/1DgtdT0WELTWv9P6II_OA2AHOEiHCj-nK/view?usp=sharing).
+**Pre-trained SAYD** can be downloaded [here](https://huggingface.co/Yz-hz/SAYD/upload/main).
 
 ## Getting Started
 
